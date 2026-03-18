@@ -154,3 +154,4 @@ Writeups for rooms, challenges and Sherlocks on [HackTheBox](https://app.hackthe
   1. [Doctor - Easy](Doctor.md)
   1. [Nocturnal - Easy](Nocturnal.md)
   1. [Bounty - Easy](Bounty.md)
+  1. [Antique - Easy](Antique.md)
