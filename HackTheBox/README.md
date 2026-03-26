@@ -156,3 +156,4 @@ Writeups for rooms, challenges and Sherlocks on [HackTheBox](https://app.hackthe
   1. [Bounty - Easy](Bounty.md)
   1. [Antique - Easy](Antique.md)
   1. [Frolic - Easy](Frolic.md)
+  1. [Usage - Easy](Usage.md)
