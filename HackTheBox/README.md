@@ -159,3 +159,4 @@ Writeups for rooms, challenges and Sherlocks on [HackTheBox](https://app.hackthe
   1. [Usage - Easy](Usage.md)
   1. [Lock - Easy](Lock.md)
   1. [Celestial - Medium](Celestial.md)
+  1. [Inject - Easy](Inject.md)
