@@ -162,3 +162,4 @@ Writeups for rooms, challenges and Sherlocks on [HackTheBox](https://app.hackthe
   1. [Inject - Easy](Inject.md)
   1. [Admirer - Easy](Admirer.md)
   1. [Teacher - Easy](Teacher.md)
+  1. [Kobold - Easy](Kobold.md)
