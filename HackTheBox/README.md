@@ -164,3 +164,4 @@ Writeups for rooms, challenges and Sherlocks on [HackTheBox](https://app.hackthe
   1. [Teacher - Easy](Teacher.md)
   1. [Kobold - Easy](Kobold.md)
   1. [FriendZone - Easy](FriendZone.md)
+  1. [Planning - Easy](Planning.md)
