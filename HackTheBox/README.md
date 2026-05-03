@@ -166,3 +166,4 @@ Writeups for rooms, challenges and Sherlocks on [HackTheBox](https://app.hackthe
   1. [FriendZone - Easy](FriendZone.md)
   1. [Planning - Easy](Planning.md)
   1. [Silentium - Easy](Silentium.md)
+  1. [Return - Easy](Return.md)
