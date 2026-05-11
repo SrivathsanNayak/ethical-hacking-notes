@@ -168,3 +168,4 @@ Writeups for rooms, challenges and Sherlocks on [HackTheBox](https://app.hackthe
   1. [Silentium - Easy](Silentium.md)
   1. [Return - Easy](Return.md)
   1. [RetroTwo - Easy](RetroTwo.md)
+  1. [Outbound - Easy](Outbound.md)
