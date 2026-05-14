@@ -15,6 +15,8 @@
 
 + With respect to ```linpeas```/```winpeas```, if there is anything in the output that stands out (not necessarily highlighted by the tool, but something unusual or different), Google it - this helps to not miss any privesc vectors; and if the automated tools do not give anything, search manually
 
++ Sometimes the flags/files can be hidden in plain sight - need to read between the lines; for example, alternate data streams that can be revealed using commands like ```dir /R``` in Windows CMD, or ```allinfo``` in ```smbclient```
+
 + __ATTENTION TO DETAIL__ is crucical - this can be the deal-breaker in finding a foothold or searching for the next privesc vector
 
 + Scanning:
@@ -146,6 +148,11 @@
 
   id
   # check which groups you are part of - some groups have more permissions
+
+  newgrp docker
+  # add user to 'docker' group
+  # this works sometimes if user is not part of a specific group, we can try adding the user to that group
+  # alternate way is to use 'sg' command
 
   ls -la
   # search all files in home directory and go through them
@@ -645,6 +652,10 @@
     ```sh
     # check indicators of a Docker container
 
+    id
+    # if we are part of 'docker' group - we would have escalated privileges
+    # sometimes we can add ourselves to 'docker' group using 'sg' or 'newgrp'
+
     hostname
     # random hostname
 
@@ -653,6 +664,9 @@
 
     cat /proc/1/cgroup
     # includes 'docker' in paths
+
+    env
+    # docker containers usually have secrets in env variables
 
     ifconfig
     # check IP
@@ -879,6 +893,8 @@
     * ```/etc/ssh/sshd_config```
     * ```/home/user/.ssh/id_rsa```
     * ```/home/user/.ssh/authorized_keys```
+    * ```/home/user/.ssh/id_ed25519```
+    * ```/home/user/.ssh/id_ed25519.pub```
     * ```/home/user/.bash_history```
     * ```/var/www/html/wp-config.php```
     * ```/var/www/html/.env```
@@ -887,6 +903,12 @@
     * ```/etc/apache2/apache2.conf```
     * ```/etc/apache2/sites-enabled/000-default.conf```
     * ```/etc/apache2/sites-available/000-default.conf```
+    * ```/var/log/apache2/access.log```
+    * ```/var/log/apache2/error.log```
+    * ```/etc/nginx/sites-enabled/default```
+    * ```/etc/nginx/conf/nginx.conf```
+    * ```/var/log/nginx/access.log```
+    * ```/var/log/nginx/error.log```
     * ```/proc/self/environ```
     * ```/proc/self/cmdline```
     * ```/proc/<PID>/cmdline```
