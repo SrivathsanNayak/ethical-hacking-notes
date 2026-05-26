@@ -170,3 +170,4 @@ Writeups for rooms, challenges and Sherlocks on [HackTheBox](https://app.hackthe
   1. [RetroTwo - Easy](RetroTwo.md)
   1. [Outbound - Easy](Outbound.md)
   1. [Nest - Easy](Nest.md)
+  1. [Pandora - Easy](Pandora.md)
