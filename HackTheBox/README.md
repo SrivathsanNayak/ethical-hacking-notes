@@ -174,3 +174,4 @@ Writeups for rooms, challenges and Sherlocks on [HackTheBox](https://app.hackthe
   1. [Reactor - Easy](Reactor.md)
   1. [Spectra - Easy](Spectra.md)
   1. [Topology - Easy](Topology.md)
+  1. [Squashed - Easy](Squashed.md)
