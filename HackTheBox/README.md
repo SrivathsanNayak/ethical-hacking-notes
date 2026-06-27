@@ -177,3 +177,4 @@ Writeups for rooms, challenges and Sherlocks on [HackTheBox](https://app.hackthe
   1. [Squashed - Easy](Squashed.md)
   1. [CCTV - Easy](CCTV.md)
   1. [Connected - Easy](Connected.md)
+  1. [EscapeTwo - Easy](EscapeTwo.md)
