@@ -180,3 +180,4 @@ Writeups for rooms, challenges and Sherlocks on [HackTheBox](https://app.hackthe
   1. [EscapeTwo - Easy](EscapeTwo.md)
   1. [SolidState - Medium](SolidState.md)
   1. [Enigma - Easy](Enigma.md)
+  1. [Behind The Scenes - Very Easy](BehindTheScenes.md)
