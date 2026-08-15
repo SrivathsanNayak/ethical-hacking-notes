@@ -97,6 +97,7 @@
   * [Spoonbill.io](http://spoonbill.io/)
   * [Tinfoleak](https://tinfoleak.com/)
   * [TweetDeck](https://tweetdeck.twitter.com/)
+  * [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X (Twitter) data API for search, follower export, monitors, and MCP.
 
 * Facebook:
 
@@ -122,7 +123,7 @@
   * [SpyOnWeb](https://spyonweb.com/)
   * [VirusTotal](https://www.virustotal.com/)
   * [Visual Ping](https://visualping.io/)
-  * [Back Link Watch](http://backlinkwatch.com/index.php)
+  * [Back Link Watch](https://backlinkwatch.com/index.php)
   * [View DNS](https://viewdns.info/)
 
 * Other tools:
