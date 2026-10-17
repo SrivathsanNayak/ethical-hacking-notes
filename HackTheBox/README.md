@@ -183,3 +183,4 @@ Writeups for rooms, challenges and Sherlocks on [HackTheBox](https://app.hackthe
   1. [Behind The Scenes - Very Easy](BehindTheScenes.md)
   1. [Trick - Easy](Trick.md)
   1. [Orion - Easy](Orion.md)
+  1. [Sightless - Easy](Sightless.md)
