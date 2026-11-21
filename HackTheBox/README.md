@@ -186,3 +186,4 @@ Writeups for rooms, challenges and Sherlocks on [HackTheBox](https://app.hackthe
   1. [Sightless - Easy](Sightless.md)
   1. [Nexus - Easy](Nexus.md)
   1. [GoodGames - Easy](GoodGames.md)
+  1. [Nunchucks - Easy](Nunchucks.md)
